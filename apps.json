@@ -1,0 +1,41 @@
+{
+  "name": "Canap",
+  "identifier": "fr.canap.source",
+  "subtitle": "Lecteur IPTV pour iPhone et iPad",
+  "website": "https://github.com/AntoineChvn/canap-releases",
+  "apps": [
+    {
+      "bundleIdentifier": "fr.canap.player",
+      "name": "Canap",
+      "developerName": "Canap",
+      "subtitle": "Lecteur IPTV Xtream Codes",
+      "localizedDescription": "Lecteur IPTV pour ton abonnement Xtream Codes : direct, films, séries, guide TV, téléchargements hors ligne. Canap ne fournit aucun contenu.",
+      "iconURL": "https://raw.githubusercontent.com/AntoineChvn/canap-releases/main/icon.png",
+      "tintColor": "#F2A65A",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Canap partage vos comptes et les infos techniques de vos contenus avec vos autres appareils sur le même Wi-Fi."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "162",
+          "date": "2026-12-04T12:34:17Z",
+          "localizedDescription": "Canap 1.0.0 (162).",
+          "downloadURL": "https://github.com/AntoineChvn/canap-releases/releases/download/v1.0.0/Canap-1.0.0-162.ipa",
+          "size": 17373848,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/AntoineChvn/canap-releases/releases/download/v1.0.0/Canap-1.0.0-162.ipa",
+      "size": 17373848,
+      "versionDate": "2026-12-04T12:34:17Z",
+      "versionDescription": "Canap 1.0.0 (162)."
+    }
+  ],
+  "news": []
+}
